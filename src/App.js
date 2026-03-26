@@ -1,25 +1,34 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import "./App.css";
+import { UserProfile } from "./UserProfile";
+import Brazz from "./UserComponent";
+import { UserBio } from "./UserComponent";
+import { MyForm } from "./MyForm";
 
-function App() {
+const App = () => {
+  const [counter, setCounter] = useState(10);
+
+  const increase = () => {
+    setCounter(counter + 1);
+  };
+  const decrease = () => {
+    setCounter(counter - 1);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div
+    // className="user-page"
+    >
+      {/* <UserProfile /> */}
+      {/* <div>{counter}</div>
+      {/* <Brazz nameProps={name} bio={bio} /> */}
+      {/* <button onClick={increase}>+</button>
+      <button onClick={decrease}>-</button> */}
+
+      {/* <UserBio /> */}
+      <MyForm />
     </div>
   );
-}
+};
 
 export default App;
